@@ -109,4 +109,5 @@ pip install torch torchvision scikit-learn pandas matplotlib gradio
 
 ## 👤 Author
 
-**Sadeen Abusoud** (Student ID: 23110161)
+**Sadeen Abusoud** 
+
